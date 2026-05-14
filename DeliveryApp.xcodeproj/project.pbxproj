@@ -1,0 +1,498 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2AFB22D92222CCB5000BE9A7 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AFB22D82222CCB5000BE9A7 /* AppDelegate.swift */; };
+		2AFB22DB2222CCB5000BE9A7 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AFB22DA2222CCB5000BE9A7 /* ViewController.swift */; };
+		2AFB22DE2222CCB5000BE9A7 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2AFB22DC2222CCB5000BE9A7 /* Main.storyboard */; };
+		2AFB22E02222CCB7000BE9A7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2AFB22DF2222CCB7000BE9A7 /* Assets.xcassets */; };
+		2AFB22E32222CCB7000BE9A7 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2AFB22E12222CCB7000BE9A7 /* LaunchScreen.storyboard */; };
+		2AFB22EC2222CDE9000BE9A7 /* APIServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AFB22EB2222CDE9000BE9A7 /* APIServices.swift */; };
+		2AFB22EE2222D873000BE9A7 /* NetworkAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AFB22ED2222D873000BE9A7 /* NetworkAdapter.swift */; };
+		2AFB22F22222DD9B000BE9A7 /* DeliveryListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AFB22F12222DD9B000BE9A7 /* DeliveryListViewController.swift */; };
+		2AFB22F52222DE74000BE9A7 /* DeliveryListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AFB22F42222DE74000BE9A7 /* DeliveryListViewModel.swift */; };
+		2AFB22F72222DECC000BE9A7 /* Dynamic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AFB22F62222DECC000BE9A7 /* Dynamic.swift */; };
+		2AFB22FB2222E0A4000BE9A7 /* DeliveryDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AFB22FA2222E0A4000BE9A7 /* DeliveryDetail.swift */; };
+		2AFB22FD2222E0EF000BE9A7 /* Location.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AFB22FC2222E0EF000BE9A7 /* Location.swift */; };
+		2AFB22FF2222E132000BE9A7 /* DeliveryListViewModelViewFromDeliverDetails.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AFB22FE2222E132000BE9A7 /* DeliveryListViewModelViewFromDeliverDetails.swift */; };
+		B15FC05D504463CB39A648BA /* Pods_DeliveryApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CCF8A53692EA42406FC7A31B /* Pods_DeliveryApp.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0EF18D2BCEBB472C15330A32 /* Pods-DeliveryApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DeliveryApp.release.xcconfig"; path = "Pods/Target Support Files/Pods-DeliveryApp/Pods-DeliveryApp.release.xcconfig"; sourceTree = "<group>"; };
+		2AFB22D52222CCB5000BE9A7 /* DeliveryApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DeliveryApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2AFB22D82222CCB5000BE9A7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		2AFB22DA2222CCB5000BE9A7 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		2AFB22DD2222CCB5000BE9A7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		2AFB22DF2222CCB7000BE9A7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2AFB22E22222CCB7000BE9A7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		2AFB22E42222CCB7000BE9A7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2AFB22EB2222CDE9000BE9A7 /* APIServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIServices.swift; sourceTree = "<group>"; };
+		2AFB22ED2222D873000BE9A7 /* NetworkAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkAdapter.swift; sourceTree = "<group>"; };
+		2AFB22F12222DD9B000BE9A7 /* DeliveryListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeliveryListViewController.swift; sourceTree = "<group>"; };
+		2AFB22F42222DE74000BE9A7 /* DeliveryListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeliveryListViewModel.swift; sourceTree = "<group>"; };
+		2AFB22F62222DECC000BE9A7 /* Dynamic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dynamic.swift; sourceTree = "<group>"; };
+		2AFB22FA2222E0A4000BE9A7 /* DeliveryDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeliveryDetail.swift; sourceTree = "<group>"; };
+		2AFB22FC2222E0EF000BE9A7 /* Location.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Location.swift; sourceTree = "<group>"; };
+		2AFB22FE2222E132000BE9A7 /* DeliveryListViewModelViewFromDeliverDetails.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeliveryListViewModelViewFromDeliverDetails.swift; sourceTree = "<group>"; };
+		AE8B11214140FA712EBDE475 /* Pods-DeliveryApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DeliveryApp.debug.xcconfig"; path = "Pods/Target Support Files/Pods-DeliveryApp/Pods-DeliveryApp.debug.xcconfig"; sourceTree = "<group>"; };
+		CCF8A53692EA42406FC7A31B /* Pods_DeliveryApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_DeliveryApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2AFB22D22222CCB5000BE9A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B15FC05D504463CB39A648BA /* Pods_DeliveryApp.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2AFB22CC2222CCB5000BE9A7 = {
+			isa = PBXGroup;
+			children = (
+				2AFB22D72222CCB5000BE9A7 /* DeliveryApp */,
+				2AFB22D62222CCB5000BE9A7 /* Products */,
+				9AE1816051DFFBD58F70B988 /* Pods */,
+				D3548DAAB3BAAF77B1737F7B /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		2AFB22D62222CCB5000BE9A7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2AFB22D52222CCB5000BE9A7 /* DeliveryApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2AFB22D72222CCB5000BE9A7 /* DeliveryApp */ = {
+			isa = PBXGroup;
+			children = (
+				2AFB22EA2222CD59000BE9A7 /* Network */,
+				2AFB22F02222DD77000BE9A7 /* View */,
+				2AFB22F32222DE59000BE9A7 /* ViewModel */,
+				2AFB22F92222E094000BE9A7 /* Model */,
+				2AFB22D82222CCB5000BE9A7 /* AppDelegate.swift */,
+				2AFB22DA2222CCB5000BE9A7 /* ViewController.swift */,
+				2AFB22DC2222CCB5000BE9A7 /* Main.storyboard */,
+				2AFB22DF2222CCB7000BE9A7 /* Assets.xcassets */,
+				2AFB22E12222CCB7000BE9A7 /* LaunchScreen.storyboard */,
+				2AFB22E42222CCB7000BE9A7 /* Info.plist */,
+			);
+			path = DeliveryApp;
+			sourceTree = "<group>";
+		};
+		2AFB22EA2222CD59000BE9A7 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				2AFB22EB2222CDE9000BE9A7 /* APIServices.swift */,
+				2AFB22ED2222D873000BE9A7 /* NetworkAdapter.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		2AFB22F02222DD77000BE9A7 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				2AFB22F12222DD9B000BE9A7 /* DeliveryListViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		2AFB22F32222DE59000BE9A7 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				2AFB22F82222E053000BE9A7 /* DeliveryListViewModel */,
+				2AFB22F62222DECC000BE9A7 /* Dynamic.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		2AFB22F82222E053000BE9A7 /* DeliveryListViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				2AFB22F42222DE74000BE9A7 /* DeliveryListViewModel.swift */,
+				2AFB22FE2222E132000BE9A7 /* DeliveryListViewModelViewFromDeliverDetails.swift */,
+			);
+			path = DeliveryListViewModel;
+			sourceTree = "<group>";
+		};
+		2AFB22F92222E094000BE9A7 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				2AFB22FA2222E0A4000BE9A7 /* DeliveryDetail.swift */,
+				2AFB22FC2222E0EF000BE9A7 /* Location.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		9AE1816051DFFBD58F70B988 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				AE8B11214140FA712EBDE475 /* Pods-DeliveryApp.debug.xcconfig */,
+				0EF18D2BCEBB472C15330A32 /* Pods-DeliveryApp.release.xcconfig */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		D3548DAAB3BAAF77B1737F7B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CCF8A53692EA42406FC7A31B /* Pods_DeliveryApp.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2AFB22D42222CCB5000BE9A7 /* DeliveryApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2AFB22E72222CCB7000BE9A7 /* Build configuration list for PBXNativeTarget "DeliveryApp" */;
+			buildPhases = (
+				02FC8D7A418390002E171378 /* [CP] Check Pods Manifest.lock */,
+				2AFB22D12222CCB5000BE9A7 /* Sources */,
+				2AFB22D22222CCB5000BE9A7 /* Frameworks */,
+				2AFB22D32222CCB5000BE9A7 /* Resources */,
+				EFBB7EC3034DE5793E699365 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DeliveryApp;
+			productName = DeliveryApp;
+			productReference = 2AFB22D52222CCB5000BE9A7 /* DeliveryApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2AFB22CD2222CCB5000BE9A7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1010;
+				LastUpgradeCheck = 1010;
+				ORGANIZATIONNAME = irna;
+				TargetAttributes = {
+					2AFB22D42222CCB5000BE9A7 = {
+						CreatedOnToolsVersion = 10.1;
+					};
+				};
+			};
+			buildConfigurationList = 2AFB22D02222CCB5000BE9A7 /* Build configuration list for PBXProject "DeliveryApp" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2AFB22CC2222CCB5000BE9A7;
+			productRefGroup = 2AFB22D62222CCB5000BE9A7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2AFB22D42222CCB5000BE9A7 /* DeliveryApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2AFB22D32222CCB5000BE9A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2AFB22E32222CCB7000BE9A7 /* LaunchScreen.storyboard in Resources */,
+				2AFB22E02222CCB7000BE9A7 /* Assets.xcassets in Resources */,
+				2AFB22DE2222CCB5000BE9A7 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		02FC8D7A418390002E171378 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-DeliveryApp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		EFBB7EC3034DE5793E699365 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${SRCROOT}/Pods/Target Support Files/Pods-DeliveryApp/Pods-DeliveryApp-frameworks.sh",
+				"${BUILT_PRODUCTS_DIR}/Alamofire/Alamofire.framework",
+				"${BUILT_PRODUCTS_DIR}/Kingfisher/Kingfisher.framework",
+				"${BUILT_PRODUCTS_DIR}/Moya/Moya.framework",
+				"${BUILT_PRODUCTS_DIR}/ReachabilitySwift/Reachability.framework",
+				"${BUILT_PRODUCTS_DIR}/Result/Result.framework",
+				"${BUILT_PRODUCTS_DIR}/SnapKit/SnapKit.framework",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Alamofire.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Kingfisher.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Moya.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Reachability.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Result.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/SnapKit.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-DeliveryApp/Pods-DeliveryApp-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2AFB22D12222CCB5000BE9A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2AFB22F22222DD9B000BE9A7 /* DeliveryListViewController.swift in Sources */,
+				2AFB22DB2222CCB5000BE9A7 /* ViewController.swift in Sources */,
+				2AFB22F52222DE74000BE9A7 /* DeliveryListViewModel.swift in Sources */,
+				2AFB22F72222DECC000BE9A7 /* Dynamic.swift in Sources */,
+				2AFB22FF2222E132000BE9A7 /* DeliveryListViewModelViewFromDeliverDetails.swift in Sources */,
+				2AFB22FD2222E0EF000BE9A7 /* Location.swift in Sources */,
+				2AFB22D92222CCB5000BE9A7 /* AppDelegate.swift in Sources */,
+				2AFB22EE2222D873000BE9A7 /* NetworkAdapter.swift in Sources */,
+				2AFB22FB2222E0A4000BE9A7 /* DeliveryDetail.swift in Sources */,
+				2AFB22EC2222CDE9000BE9A7 /* APIServices.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		2AFB22DC2222CCB5000BE9A7 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2AFB22DD2222CCB5000BE9A7 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		2AFB22E12222CCB7000BE9A7 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2AFB22E22222CCB7000BE9A7 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		2AFB22E52222CCB7000BE9A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2AFB22E62222CCB7000BE9A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2AFB22E82222CCB7000BE9A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AE8B11214140FA712EBDE475 /* Pods-DeliveryApp.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 2FEMK2NY4Z;
+				INFOPLIST_FILE = DeliveryApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.irna.DeliveryApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2AFB22E92222CCB7000BE9A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0EF18D2BCEBB472C15330A32 /* Pods-DeliveryApp.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 2FEMK2NY4Z;
+				INFOPLIST_FILE = DeliveryApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.irna.DeliveryApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2AFB22D02222CCB5000BE9A7 /* Build configuration list for PBXProject "DeliveryApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2AFB22E52222CCB7000BE9A7 /* Debug */,
+				2AFB22E62222CCB7000BE9A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2AFB22E72222CCB7000BE9A7 /* Build configuration list for PBXNativeTarget "DeliveryApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2AFB22E82222CCB7000BE9A7 /* Debug */,
+				2AFB22E92222CCB7000BE9A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2AFB22CD2222CCB5000BE9A7 /* Project object */;
+}
